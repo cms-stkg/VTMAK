@@ -1,0 +1,95 @@
+surface,state_id
+대기,Holding
+사격,Firing
+공격 이동,Approaching
+피격,Engaging
+공격 준비,Emplaced
+방어,Occupying
+지휘소 대기,Holding
+제압,Halted
+중피해,Engaging
+사격 준비,Emplaced
+방어사격,Firing
+이동,Moving
+교전,Engaging
+후퇴,Withdrawing
+직접사격,Firing
+관측,Holding
+전투 불능,Destroyed
+탑승 또는 근접 이동,Moving
+증원 이동,Moving
+우회 이동,Moving
+손상,Engaging
+정차,Halted
+제압사격,Halted
+점령 및 방어,Occupying
+적재,Holding
+감시,Holding
+탑승 준비,Emplaced
+조준,Emplaced
+측방 이동,Moving
+목표 A는 피격 지역,Engaging
+사격 중지,Halted
+대전차 공격,Unknown
+준비,Emplaced
+중손상,Engaging
+제압 또는 중피해,Halted
+수송 이동,Moving
+침투 이동,Moving
+적 포병진지는 피격 지역,Engaging
+정상 진입,Unknown
+피격 또는 제압,Halted
+중피해 또는 후퇴 준비,Withdrawing
+하차 후 공격 이동,Approaching
+근접화력 사격,Firing
+역습 준비,Emplaced
+역습 이동,Moving
+침투 준비,Emplaced
+야간 공격 준비,Emplaced
+목표 A 북측은 피격 지역,Engaging
+반격 준비,Emplaced
+후퇴 병력 수송 이동,Withdrawing
+는이동,Moving
+제거,Unknown
+보급 정차,Halted
+하차,Unknown
+제압 또는 피격,Halted
+교전 또는 이동,Engaging
+목표 B 북측은 피격 지역,Engaging
+교전 또는공격 이동,Approaching
+방어선 보강 이동,Moving
+Resupply,Unknown
+통신 대기,Holding
+적 포병진지는 제압 지역,Halted
+의 방어사격 이후 제거,Firing
+후퇴 준비,Withdrawing
+전환하지만 전투 가능,Unknown
+이동 또는 대기,Moving
+현 위치 방어,Occupying
+전환하지만 사격 가능,Firing
+우회 공격 이동,Approaching
+중피해 또는 정상 진입,Engaging
+후방 이동,Moving
+정상 진 입 및 교전,Engaging
+방어 또는 이동,Moving
+감시 및 조준,Emplaced
+네 객체는후퇴 또는 대기,Withdrawing
+공격 이동 또는 교전,Approaching
+방어사격 또는 피격,Engaging
+대기 또는 임시 방어,Occupying
+후퇴 준비 또는 제압,Withdrawing
+엄호사격,Firing
+목표 A는 제압 지역,Halted
+차단 위치 점유,Unknown
+대기 또는 피격,Engaging
+교전 또는 피격,Engaging
+방어 또는 대기,Occupying
+정상 아래 집결,Unknown
+집결,Unknown
+목표 A 북측은 제압 지역,Halted
+후퇴 준비 또는 중피해,Withdrawing
+전진 이동,Moving
+엄호 방어,Occupying
+피격 또는 이동,Engaging
+목표 A 남측은 피격 지역,Engaging
+후퇴 후 방어,Withdrawing
