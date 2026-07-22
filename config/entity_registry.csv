@@ -1,4 +1,4 @@
-surface,object_id,entity_class,type_group,faction,uuid,weapons
+﻿surface,object_id,entity_class,type_group,faction,uuid,weapons
 적 제 335 연대 공격팀 1,OBJ_적제335연대공격팀1,Russian Soldier AK47,보병 - 소총(M4 계열),RED,,M4 rifle
 적 제 336 연대 증원팀 1,OBJ_적제336연대증원팀1,Russian Soldier AK47,보병 - 소총(M4 계열),RED,,M4 rifle
 제 29 연대 축소 공격팀 1,OBJ_제29연대축소공격팀1,US Army M4,보병 - 소총(M4 계열),BLUE,,M4 rifle
@@ -10,7 +10,7 @@ surface,object_id,entity_class,type_group,faction,uuid,weapons
 제 29 연대축소 공격팀 3,OBJ_제29연대축소공격팀3,US Army M4,보병 - 소총(M4 계열),BLUE,,M4 rifle
 적 제 336 연대 증원팀 2,OBJ_적제336연대증원팀2,Russian Soldier AK47,보병 - 소총(M4 계열),RED,,M4 rifle
 제 30 연대 축소 방어팀 2,OBJ_제30연대축소방어팀2,US Army M4,보병 - 소총(M4 계열),BLUE,,M4 rifle
-제 28 연대 축소 역습팀 1,OBJ_제28연대축소역습팀1,US ArmyM4,보병 - 소총(M4 계열),BLUE,,M4 rifle
+제 28 연대 축소 역습팀 1,OBJ_제28연대축소역습팀1,US Army M4,보병 - 소총(M4 계열),BLUE,,M4 rifle
 적 박격포 1,OBJ_적박격포1,MO 120RT 61 Mortar,포병 - 박격포(m9333he 계열),RED,,Indirect-Fire-Gun:m9333he
 적 제 342 연대 지원팀 1,OBJ_적제342연대지원팀1,Russian Soldier AK47,보병 - 소총(M4 계열),RED,,M4 rifle
 적 제 340 연대 공격팀 1,OBJ_적제340연대공격팀1,Russian Soldier AK47,보병 - 소총(M4 계열),RED,,M4 rifle
@@ -37,7 +37,7 @@ surface,object_id,entity_class,type_group,faction,uuid,weapons
 적 병력수송 장갑차 1,OBJ_적병력수송장갑차1,BTR 60 APC,차량/장갑차 - M2HB 계열,RED,,M2HB Machine Gun
 아군 탄약 보급차량,OBJ_아군탄약보급차량,M1028 FMTV Canvas Cargo Truck,차량/장갑차 - M2HB 계열,BLUE,,M2HB Machine Gun
 아군 박격포 1,OBJ_아군박격포1,MO 120RT 61 Mortar,포병 - 박격포(m9333he 계열),BLUE,,Indirect-Fire-Gun:m9333he
-적 전차 2,OBJ_적전차2,T 72MBT,차량/장갑차 - M2HB 계열,RED,,M2HB Machine Gun
+적 전차 2,OBJ_적전차2,T 72 MBT,차량/장갑차 - M2HB 계열,RED,,M2HB Machine Gun
 제 30 연대 축소 방어팀 3,OBJ_제30연대축소방어팀3,US Army M4,보병 - 소총(M4 계열),BLUE,,M4 rifle
 적 병력수송 장갑차 2,OBJ_적병력수송장갑차2,BTR 80 APC,차량/장갑차 - M2HB 계열,RED,,M2HB Machine Gun
 적 박격포 2,OBJ_적박격포2,MO 120RT 61 Mortar,포병 - 박격포(m9333he 계열),RED,,Indirect-Fire-Gun:m9333he
@@ -56,9 +56,9 @@ surface,object_id,entity_class,type_group,faction,uuid,weapons
 적 제 334 연대 공격팀 2,OBJ_적제334연대공격팀2,Russian Soldier AK47,보병 - 소총(M4 계열),RED,,M4 rifle
 적 탄약 보급차량,OBJ_적탄약보급차량,GAZ 66 Truck,차량/장갑차 - M2HB 계열,RED,,M2HB Machine Gun
 적 관측반,OBJ_적관측반,Russian Soldier Sniper-127,보병 - 소총(M4 계열),RED,,M4 rifle
-284 고지 관측반,OBJ_284고지관측반,,보병 - 소총(M4 계열),BLUE,,M4 rifle
-고지 관측반,OBJ_고지관측반,US ArmyXM107 284,보병 - 소총(M4 계열),BLUE,,M4 rifle
+284 고지 관측반,OBJ_284고지관측반,US Army M4,보병 - 소총(M4 계열),BLUE,,M4 rifle
+고지 관측반,OBJ_고지관측반,US Army XM107,보병 - 소총(M4 계열),BLUE,,M4 rifle
 적 제 342 연대 지원팀 3,OBJ_적제342연대지원팀3,Russian Soldier AK47,보병 - 소총(M4 계열),RED,,M4 rifle
-제 51 연대 축소 지원팀,OBJ_제51연대축소지원팀,USArmy M4,보병 - 소총(M4 계열),BLUE,,M4 rifle
+제 51 연대 축소 지원팀,OBJ_제51연대축소지원팀,US Army M4,보병 - 소총(M4 계열),BLUE,,M4 rifle
 제 51 연대 대전차 지원팀,OBJ_제51연대대전차지원팀,US Army Javelin,보병 - RPG 계열,BLUE,,Handheld RPG Launcher
 적 후속 보급차량,OBJ_적후속보급차량,M35 Truck,차량/장갑차 - M2HB 계열,RED,,M2HB Machine Gun

@@ -1,0 +1,48 @@
+action_id,task_kind,notes
+ACT_이동,move,좌표/통제점/경로는 target ref_kind로 결정
+ACT_전진,move,
+ACT_접근,move,
+ACT_진입,move,
+ACT_남측으로이동,move,
+ACT_후퇴,move,이탈 이동
+ACT_집결,move,
+ACT_주변에집결,move,
+ACT_대형으로집결,move,
+ACT_공격,fire_direct,공격은 사격으로 실체화
+ACT_사격,fire_direct,
+ACT_직접사격,fire_direct,
+ACT_방어사격,fire_direct,
+ACT_제압사격,fire_direct,
+ACT_향해제압사격,fire_direct,
+ACT_차단사격,fire_direct,
+ACT_향해차단사격,fire_direct,
+ACT_견제사격,fire_direct,
+ACT_엄호사격,fire_direct,
+ACT_교전,fire_direct,
+ACT_재사격,fire_direct,
+ACT_간접사격,fire_indirect,포병 ffe-on-*; target ref_kind로 변형 결정
+ACT_대포병사격,fire_indirect,
+ACT_지원사격,fire_indirect,
+ACT_공격준비사격,fire_indirect,
+ACT_포격,fire_indirect,
+ACT_조준,aim,set-aiming-point
+ACT_정렬,aim,포신 정렬 → set-aiming-point
+ACT_하차,disembark,
+ACT_감시,noop,상태 전용(관측 자세) — plan task 없음
+ACT_관측,noop,
+ACT_계속관측,noop,
+ACT_위치,noop,초기 배치로 흡수
+ACT_자세,noop,
+ACT_엄호자세,noop,
+ACT_정차,noop,정지 — wait task 부재
+ACT_중지,noop,
+ACT_이동을중지,noop,
+ACT_잔류,noop,
+ACT_유지,noop,
+ACT_차단,noop,차단 배치(상태)
+ACT_대기,noop,
+ACT_시작,noop,서술 개시 — task 아님
+ACT_기록,noop,관측 기록 — task 아님
+ACT_매핑하면,unmapped,파싱 아티팩트 의심 — 레지스트리 점검 필요
+ACT_이동속도,unmapped,속도 서술 파편 의심
+ACT_속도,unmapped,

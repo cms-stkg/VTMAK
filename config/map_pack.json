@@ -1,0 +1,65 @@
+{
+  "map_pack": "hill395_ala_moana_v0",
+  "terrain": "..\\userData\\terrains\\Ala Moana.mtf",
+  "coord_unit": "geodetic",
+  "note": "좌표는 lat/lon(도)·alt(m)로 사람이 채운다. .scnx 저장 시 writer가 WGS84 geodetic→ECEF(geocentric meters)로 변환한다(golden ys2.scnx의 (location X Y Z)가 ECEF임을 확인). 여기에 없는 LOC_id는 location_registry.ref_value로 폴백, 둘 다 0,0,0이면 G3가 FAIL. VR-Forces GUI는 위경도로 표시하므로 GUI에서 찍은 값을 그대로 적으면 된다.",
+  "points": {
+    "LOC_백마고지정상": {
+      "lat": 21.3891179,
+      "lon": -157.7434851,
+      "alt": 67.789
+    },
+    "LOC_적기갑대기지역": {
+      "lat": 21.3814837,
+      "lon": -157.7383484,
+      "alt": 2.7
+    },
+    "LOC_아군보급정비집결지": {
+      "lat": 21.395347,
+      "lon": -157.7517916,
+      "alt": 13.034
+    },
+    "LOC_아군포병박격포사격진지": {
+      "lat": 21.4004306,
+      "lon": -157.7468703,
+      "alt": 4.029
+    },
+    "LOC_적북측집결지": {
+      "lat": 21.3832112,
+      "lon": -157.7360987,
+      "alt": 3.1
+    },
+    "LOC_적포병진지": {
+      "lat": 21.3864013,
+      "lon": -157.7336258,
+      "alt": -1.689
+    },
+    "LOC_화랑고지전초": {
+      "lat": 21.3755696,
+      "lon": -157.7483597,
+      "alt": 105.805
+    },
+    "LOC_284고지관측소": {
+      "lat": 21.3703716,
+      "lon": -157.7475143,
+      "alt": 94.15
+    }
+  },
+  "routes": {},
+  "control_points": {},
+  "auto_placement": {
+    "enabled": true,
+    "note": "ys2 실배치 1.85배(주력 포병 사거리 최소 충족). 사거리 미달 간접사격은 자동 스킵(오류 0). 배율은 이 값만 바꿔 조정.",
+    "bounds": {
+      "lat": [
+        21.36637,
+        21.40444
+      ],
+      "lon": [
+        -157.75461,
+        -157.73081
+      ]
+    },
+    "default_alt": 0.0
+  }
+}
