@@ -201,7 +201,9 @@ def _find_action(key: str, reg: Registry):
 
 
 def _role_of(key: str, mt: _Match) -> str:
-    tail = key[mt.end:mt.end + 8]
+    # 역할명 뒤에 닫는 괄호가 붙는다('… 적 자주포 1)을 향해'). 괄호를 먼저
+    # 걷어내지 않으면 ')'가 행위자 조사로 잡혀 대상이 행위자로 둔갑한다.
+    tail = key[mt.end:mt.end + 10].lstrip(")(]}")
     for p in LOC_PARTICLES:
         if tail.startswith(p):
             return "location"

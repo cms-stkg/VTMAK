@@ -1,0 +1,39 @@
+primitive,type_group,target_kind,catalog_behavior,비고
+MOVE,보병 - 소총(M4 계열),ANY,좌표로 이동,
+MOVE,보병 - RPG 계열,ANY,좌표로 이동,
+MOVE,차량/장갑차 - M2HB 계열,ANY,통제점으로 이동,
+MOVE,포병 - 155mm 자주포,ANY,,자주포 이동 임무 미확보
+MOVE,포병 - 박격포(m9333he 계열),ANY,,박격포 이동 임무 미확보
+MOVE_ROUTE,보병 - 소총(M4 계열),ANY,경로 따라 이동,
+MOVE_ROUTE,보병 - RPG 계열,ANY,경로 따라 이동,
+MOVE_ROUTE,차량/장갑차 - M2HB 계열,ANY,경로 따라 이동,
+FOLLOW,보병 - 소총(M4 계열),ENTITY,객체 추적,
+FOLLOW,보병 - RPG 계열,ENTITY,객체 추적,
+FOLLOW,차량/장갑차 - M2HB 계열,ENTITY,객체 추적,
+EMBARK,보병 - 소총(M4 계열),ENTITY,차량 탑승,
+EMBARK,보병 - RPG 계열,ENTITY,차량 탑승,
+DISEMBARK,보병 - 소총(M4 계열),ANY,차량 하차,
+DISEMBARK,보병 - RPG 계열,ANY,차량 하차,
+FIRE,보병 - 소총(M4 계열),ENTITY,대상 직접사격,
+FIRE,보병 - RPG 계열,ENTITY,대상 직접사격,
+FIRE,차량/장갑차 - M2HB 계열,ENTITY,대상 직접사격,
+FIRE,포병 - 155mm 자주포,ENTITY,Entity 대상 간접사격,
+FIRE,포병 - 155mm 자주포,LOCATION,좌표 대상 간접사격,
+FIRE,포병 - 박격포(m9333he 계열),ENTITY,Entity 대상 간접사격,
+FIRE,포병 - 박격포(m9333he 계열),LOCATION,좌표 대상 간접사격,
+FIRE,보병 - 소총(M4 계열),LOCATION,,보병의 지점 사격 임무 미확보
+FIRE,보병 - RPG 계열,LOCATION,,
+FIRE,차량/장갑차 - M2HB 계열,LOCATION,,전차의 지점 사격 임무 미확보
+AIM,보병 - 소총(M4 계열),ENTITY,객체 조준,
+AIM,보병 - RPG 계열,ENTITY,객체 조준,
+AIM,차량/장갑차 - M2HB 계열,ENTITY,객체 조준,
+AIM,차량/장갑차 - M2HB 계열,LOCATION,방향 조준,
+AIM,포병 - 155mm 자주포,LOCATION,,포신 정렬 임무 미확보
+AIM,포병 - 박격포(m9333he 계열),LOCATION,,
+SET_TARGET,차량/장갑차 - M2HB 계열,ENTITY,대상 지정,
+WAIT_DURATION,*,ANY,,GUI 추출 필요 - Task > Wait > Wait Duration
+WAIT_ELAPSED,*,ANY,,GUI 추출 필요 - Task > Wait > Wait Elapsed (시각 앵커 실현)
+OBSERVE,*,ANY,,GUI 추출 필요 - Look At / Sector of Responsibility / Patrol
+POSTURE_DEFEND,*,ANY,,GUI 추출 필요 - Posture / Find Cover / ROE
+HALT,*,ANY,,GUI 추출 필요 - Come To Stop
+REPORT,*,ANY,,GUI 추출 필요 - Send Radio Task / Send Text Message

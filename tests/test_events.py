@@ -77,6 +77,18 @@ def test_hit_event_moves_actor_to_affected(reg):
     assert e.actors == []
 
 
+def test_entity_target_is_not_swallowed_as_actor(reg):
+    # '… 적 제 340 연대 공격팀 1)을 향해' — 역할명 뒤 닫는 괄호를 걷어내지
+    # 않으면 ')'가 행위자 조사로 잡혀 대상이 아군의 동료로 둔갑한다.
+    body = ("02:00 에 MO 120RT 61 Mortar( 아군 박격포 1)은 아군 포병 · 박격포 "
+            "사격진지에서 Russian Soldier AK47( 적 제 340 연대 공격팀 1)을 향해 "
+            "간접사격을 실시한다 .")
+    events, _ = parse_segment(body, "1일차-2", "v2", reg)
+    e = events[0]
+    assert e.actors == ["BLUE_MTR_1"]
+    assert e.targets == ["RED_ATK_1"]
+
+
 def test_anaphoric_actor_is_inherited_from_previous_event(reg):
     body = ("01:30 에 MO 120RT 61 Mortar( 아군 박격포 1)은 아군 포병 · 박격포 "
             "사격진지에서 적 북측 접근로를 향해 간접사격을 실시한다 . "

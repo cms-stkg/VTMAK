@@ -299,8 +299,33 @@ def _location_id(surface: str) -> str:
     return "LOC_" + re.sub(r"[^0-9A-Za-z가-힣]", "", surface)
 
 
+# 사람이 채우는 칸. 덮어쓰기 대상 파일에 이미 값이 있으면 보존한다.
+HAND_FILLED = {"expansion", "layer", "kg_relation", "uuid", "ref_value",
+               "ref_kind", "type_group", "state_id"}
+
+
+def _merge_hand_filled(path: Path, rows: list[dict], key: str) -> None:
+    """기존 파일에서 사람이 채운 칸을 가져와 덮어쓰기를 막는다.
+
+    좌표·UUID·expansion을 손으로 채운 뒤 --suffix "" 로 재채굴하면 그 값이
+    통째로 날아간다. 같은 surface가 있으면 사람이 채운 칸을 물려받는다.
+    """
+    if not path.exists():
+        return
+    with open(path, encoding="utf-8-sig", newline="") as f:
+        old = {nz(r.get(key, "")): r for r in csv.DictReader(f)}
+    for r in rows:
+        prev = old.get(nz(r.get(key, "")))
+        if not prev:
+            continue
+        for col in HAND_FILLED & set(r) & set(prev):
+            if prev[col]:
+                r[col] = prev[col]
+
+
 def _write(path: Path, rows: list[dict], fields: list[str], min_count: int) -> int:
     kept = [r for r in rows if r["_count"] >= min_count]
+    _merge_hand_filled(path, kept, fields[0])
     with open(path, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=fields)
         w.writeheader()
